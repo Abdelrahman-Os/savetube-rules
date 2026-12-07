@@ -1,12 +1,39 @@
 {
-  "version": 2,
+  "version": 3,
   "prefer_ffmpeg_hls": true,
   "auto_merge_audio": true,
-  "min_video_size_bytes": 120000,
-  "extra_video_extensions": [".m4v", ".flv", ".f4v"],
-  "extra_audio_extensions": [".flac", ".weba"],
-  "audio_url_keywords": ["mime_type=audio", "content_type=audio", "dash_audio", "audio_only"],
+  "min_video_size_bytes": 80000,
+  "extra_video_extensions": [
+    ".m4v",
+    ".flv",
+    ".f4v"
+  ],
+  "extra_audio_extensions": [
+    ".flac",
+    ".weba"
+  ],
+  "audio_url_keywords": [
+    "mime_type=audio",
+    "content_type=audio",
+    "dash_audio",
+    "audio_only"
+  ],
   "extra_media_url_patterns": [
+    "tiktok.com&&/video/",
+    "tiktok.com&&/aweme/v1/play",
+    "tiktok.com&&mime_type=video",
+    "tiktokcdn&&/video/",
+    "tiktokcdn&&/tos/",
+    "tiktokcdn&&-ve-",
+    "tiktokcdn&&-v-",
+    "tiktokcdn&&btag=",
+    "tiktokcdn&&item_id=",
+    "tiktokcdn&&video_id=",
+    "tiktokv.com&&/play",
+    "tiktokv.com&&video_id=",
+    "bytevcloud.com&&/video/",
+    "bytefcdn.com&&/video/",
+    "muscdn.com&&/video/",
     "twimg.com&&.mp4",
     "twimg.com&&.m3u8",
     "pinimg.com&&.m3u8",
@@ -36,9 +63,18 @@
     "browser_native_hd_url",
     "browser_native_sd_url",
     "video_url",
+    "videoUrl",
     "contentUrl",
     "playAddr",
-    "downloadAddr"
+    "downloadAddr",
+    "playApi",
+    "playUrl",
+    "play_url",
+    "h264Url",
+    "h265Url",
+    "bytevc1Url",
+    "main_url",
+    "backup_url"
   ],
   "extra_iframe_keywords": [
     "player",
@@ -50,7 +86,12 @@
     "cloudflare"
   ],
   "custom_user_agents": {},
-  "custom_referers": {},
+  "custom_referers": {
+    "tiktok": "https://www.tiktok.com/",
+    "tiktokcdn": "https://www.tiktok.com/",
+    "tiktokv.com": "https://www.tiktok.com/",
+    "byteoversea.com": "https://www.tiktok.com/"
+  },
   "blocked_domains": [
     "youtube.com",
     "youtu.be",
