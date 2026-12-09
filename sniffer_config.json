@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "prefer_ffmpeg_hls": true,
   "auto_merge_audio": true,
   "min_video_size_bytes": 80000,
@@ -19,6 +19,17 @@
     "audio_only"
   ],
   "extra_media_url_patterns": [
+    "mycdn.me&&sig=",
+    "mycdn.me&&type=",
+    "mycdn.me&&.m3u8",
+    "mycdn.me&&.mp4",
+    "okcdn.ru&&sig=",
+    "okcdn.ru&&type=",
+    "okcdn.ru&&.m3u8",
+    "okcdn.ru&&.mp4",
+    "vkuservideo&&.mp4",
+    "vkuservideo&&.m3u8",
+    "vkuservideo&&type=",
     "tiktok.com&&/video/",
     "tiktok.com&&/aweme/v1/play",
     "tiktok.com&&mime_type=video",
@@ -65,6 +76,10 @@
     "video_url",
     "videoUrl",
     "contentUrl",
+    "hlsManifestUrl",
+    "hlsMasterPlaylistUrl",
+    "ondemandHls",
+    "ondemandDash",
     "playAddr",
     "downloadAddr",
     "playApi",
@@ -83,10 +98,19 @@
     "dailymotion",
     "brightcove",
     "jwplatform",
-    "cloudflare"
+    "cloudflare",
+    "ok.ru",
+    "videoembed"
+  ],
+  "dedicated_video_domains": [
+    "tiktok.com",
+    "ok.ru"
   ],
   "custom_user_agents": {},
   "custom_referers": {
+    "ok.ru": "https://ok.ru/",
+    "mycdn.me": "https://ok.ru/",
+    "okcdn.ru": "https://ok.ru/",
     "tiktok": "https://www.tiktok.com/",
     "tiktokcdn": "https://www.tiktok.com/",
     "tiktokv.com": "https://www.tiktok.com/",
