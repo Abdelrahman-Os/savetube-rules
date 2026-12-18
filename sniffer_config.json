@@ -225,7 +225,13 @@
     "kwai.com",
     "likee.video",
     "snapchat.com",
-    "threads.net"
+    "threads.net" ,
+        "youtube.com",
+    "youtu.be",
+    "googlevideo.com",
+    "youtube-nocookie.com",
+    "ytimg.com"
+    
   ],
   "custom_user_agents": {},
   "custom_referers": {
