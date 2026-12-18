@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 6.0.1,
   "prefer_ffmpeg_hls": true,
   "auto_merge_audio": true,
   "min_video_size_bytes": 80000,
@@ -226,7 +226,11 @@
     "likee.video",
     "snapchat.com",
     "threads.net" ,
-        
+    "youtube.com",
+    "youtu.be",
+    "googlevideo.com",
+    "youtube-nocookie.com",
+    "ytimg.com"   
     
   ],
   "custom_user_agents": {},
@@ -250,11 +254,7 @@
     "bilivideo": "https://www.bilibili.com/"
   },
   "blocked_domains": [
-        "youtube.com",
-    "youtu.be",
-    "googlevideo.com",
-    "youtube-nocookie.com",
-    "ytimg.com"
+
 
   ]
 }
