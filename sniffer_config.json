@@ -248,10 +248,6 @@
     "bilivideo": "https://www.bilibili.com/"
   },
   "blocked_domains": [
-    "youtube.com",
-    "youtu.be",
-    "googlevideo.com",
-    "youtube-nocookie.com",
-    "ytimg.com"
+
   ]
 }
